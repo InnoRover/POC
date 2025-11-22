@@ -1,0 +1,7 @@
+<map id="src/framework/controller/include/framework/controller/IController.h" name="src/framework/controller/include/framework/controller/IController.h">
+<area shape="rect" id="node1" title="Defines the base interface and input structure for controllers in the framework." alt="" coords="95,5,309,61"/>
+<area shape="rect" id="node2" href="$IPIDController_8h.html" title=" " alt="" coords="93,109,311,165"/>
+<area shape="rect" id="node3" href="$STDParallelPIDController_8h.html" title=" " alt="" coords="57,213,347,284"/>
+<area shape="rect" id="node4" href="$STDParallelPIDController_8cpp.html" title=" " alt="" coords="5,332,217,388"/>
+<area shape="rect" id="node5" href="$main_8cpp.html" title=" " alt="" coords="241,347,347,373"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="framework::controller::pid::PIDConfigBuilder::withIntegralClamping" name="framework::controller::pid::PIDConfigBuilder::withIntegralClamping">
+<area shape="rect" id="node1" title="Enables integral clamping (anti&#45;windup) with the given bounds." alt="" coords="108,5,279,61"/>
+<area shape="rect" id="node2" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,20,60,47"/>
+</map>

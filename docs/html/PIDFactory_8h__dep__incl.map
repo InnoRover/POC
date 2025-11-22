@@ -1,0 +1,5 @@
+<map id="src/framework/controller/pid/factory/include/framework/controller/pid/factory/PIDFactory.h" name="src/framework/controller/pid/factory/include/framework/controller/pid/factory/PIDFactory.h">
+<area shape="rect" id="node1" title="Declares factory functions for creating PID controllers from PIDConfig." alt="" coords="83,5,329,61"/>
+<area shape="rect" id="node2" href="$PIDFactory_8cpp.html" title=" " alt="" coords="5,109,223,151"/>
+<area shape="rect" id="node3" href="$main_8cpp.html" title=" " alt="" coords="247,117,352,143"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="src/framework/controller/pid/include/framework/controller/pid/PIDConfigBuilder.h" name="src/framework/controller/pid/include/framework/controller/pid/PIDConfigBuilder.h">
+<area shape="rect" id="node1" title="Declares the PIDConfigBuilder helper for constructing PIDConfig objects." alt="" coords="5,5,241,61"/>
+<area shape="rect" id="node2" href="$PIDTypes_8h.html" title="Defines common types and configuration structures for PID controllers." alt="" coords="57,109,190,136"/>
+</map>

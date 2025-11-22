@@ -1,0 +1,8 @@
+<map id="framework::controller::pid::ParallelPIDController" name="framework::controller::pid::ParallelPIDController">
+<area shape="rect" id="node1" title="Standard parallel&#45;form PID controller implementation." alt="" coords="401,136,593,177"/>
+<area shape="rect" id="node2" href="$classframework_1_1controller_1_1pid_1_1IPIDController.html" title="Abstract interface for all PID controller implementations." alt="" coords="29,5,192,47"/>
+<area shape="rect" id="node3" href="$structframework_1_1controller_1_1pid_1_1ClampingConfig.html" title="Configuration for output clamping (output saturation)." alt="" coords="29,71,192,112"/>
+<area shape="rect" id="node4" href="$structframework_1_1controller_1_1pid_1_1DerivativeFilterConfig.html" title="Configuration for derivative low&#45;pass filtering." alt="" coords="11,136,211,177"/>
+<area shape="rect" id="node5" href="$structframework_1_1controller_1_1pid_1_1DerivativeFilterState.html" title="Holds the runtime state for the derivative low&#45;pass filter." alt="" coords="14,201,207,243"/>
+<area shape="rect" id="node6" href="$structframework_1_1controller_1_1pid_1_1IntegralClampingConfig.html" title="Configuration for integral clamping (simple anti&#45;windup)." alt="" coords="5,267,216,308"/>
+</map>

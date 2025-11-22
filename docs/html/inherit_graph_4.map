@@ -1,0 +1,4 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classframework_1_1controller_1_1pid_1_1IPIDController.html" title="Abstract interface for all PID controller implementations." alt="" coords="5,5,168,47"/>
+<area shape="rect" id="node2" href="$classframework_1_1controller_1_1pid_1_1ParallelPIDController.html" title="Standard parallel&#45;form PID controller implementation." alt="" coords="216,5,408,47"/>
+</map>

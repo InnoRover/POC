@@ -1,0 +1,6 @@
+<map id="src/framework/controller/pid/factory/include/framework/controller/pid/factory/PIDFactory.h" name="src/framework/controller/pid/factory/include/framework/controller/pid/factory/PIDFactory.h">
+<area shape="rect" id="node1" title="Declares factory functions for creating PID controllers from PIDConfig." alt="" coords="64,5,309,61"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,117,83,143"/>
+<area shape="rect" id="node3" href="$IPIDController_8h.html" title="Declares the abstract interface for PID controller implementations." alt="" coords="107,109,266,151"/>
+<area shape="rect" id="node4" href="$PIDTypes_8h.html" title="Defines common types and configuration structures for PID controllers." alt="" coords="290,109,451,151"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="framework::controller::pid::IPIDController" name="framework::controller::pid::IPIDController">
+<area shape="rect" id="node1" title="Abstract interface for all PID controller implementations." alt="" coords="20,5,183,47"/>
+<area shape="rect" id="node2" href="$classframework_1_1controller_1_1pid_1_1ParallelPIDController.html" title="Standard parallel&#45;form PID controller implementation." alt="" coords="5,95,197,136"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="src/framework/controller/pid/parallelpidcontroller/include/framework/controller/pid/parallelpidcontroller/ParallelPIDController.h" name="src/framework/controller/pid/parallelpidcontroller/include/framework/controller/pid/parallelpidcontroller/ParallelPIDController.h">
+<area shape="rect" id="node1" title="Declares the ParallelPIDController class implementing the standard parallel PID control law." alt="" coords="11,5,342,76"/>
+<area shape="rect" id="node2" href="$IPIDController_8h.html" title="Declares the abstract interface for PID controller implementations." alt="" coords="5,124,164,165"/>
+<area shape="rect" id="node3" href="$PIDTypes_8h.html" title="Defines common types and configuration structures for PID controllers." alt="" coords="188,124,349,165"/>
+</map>

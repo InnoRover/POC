@@ -1,0 +1,7 @@
+<map id="framework::controller::pid::PIDConfigBuilder" name="framework::controller::pid::PIDConfigBuilder">
+<area shape="rect" id="node1" title="Fluent builder for constructing PIDConfig instances." alt="" coords="637,71,804,112"/>
+<area shape="rect" id="node2" href="$structframework_1_1controller_1_1pid_1_1PIDConfig.html" title="Configuration parameters for constructing a PID controller." alt="" coords="381,71,544,112"/>
+<area shape="rect" id="node3" href="$structframework_1_1controller_1_1pid_1_1ClampingConfig.html" title="Configuration for output clamping (output saturation)." alt="" coords="29,5,192,47"/>
+<area shape="rect" id="node4" href="$structframework_1_1controller_1_1pid_1_1DerivativeFilterConfig.html" title="Configuration for derivative low&#45;pass filtering." alt="" coords="11,71,211,112"/>
+<area shape="rect" id="node5" href="$structframework_1_1controller_1_1pid_1_1IntegralClampingConfig.html" title="Configuration for integral clamping (simple anti&#45;windup)." alt="" coords="5,136,216,177"/>
+</map>

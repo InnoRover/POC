@@ -1,0 +1,9 @@
+<map id="src/framework/controller/pid/include/framework/controller/pid/types/PIDTypes.h" name="src/framework/controller/pid/include/framework/controller/pid/types/PIDTypes.h">
+<area shape="rect" id="node1" title="Defines common types and configuration structures for PID controllers." alt="" coords="168,5,395,61"/>
+<area shape="rect" id="node2" href="$PIDFactory_8h.html" title="Declares factory functions for creating PID controllers from PIDConfig." alt="" coords="292,117,537,173"/>
+<area shape="rect" id="node4" href="$main_8cpp.html" title=" " alt="" coords="97,243,202,269"/>
+<area shape="rect" id="node5" href="$PIDConfigBuilder_8h.html" title="Declares the PIDConfigBuilder helper for constructing PIDConfig objects." alt="" coords="31,117,267,173"/>
+<area shape="rect" id="node6" href="$ParallelPIDController_8h.html" title="Declares the ParallelPIDController class implementing the standard parallel PID control law." alt="" coords="561,109,892,180"/>
+<area shape="rect" id="node3" href="$PIDFactory_8cpp.html" title=" " alt="" coords="343,235,561,277"/>
+<area shape="rect" id="node7" href="$ParallelPIDController_8cpp.html" title=" " alt="" coords="622,228,831,284"/>
+</map>

@@ -1,0 +1,8 @@
+<map id="main" name="main">
+<area shape="rect" id="node1" title=" " alt="" coords="5,167,60,193"/>
+<area shape="rect" id="node2" href="$classframework_1_1controller_1_1pid_1_1PIDConfigBuilder.html#a9e1d522bf9158d0086300aa3b815bd8a" title="Builds and returns the configured PIDConfig instance." alt="" coords="115,5,281,61"/>
+<area shape="rect" id="node3" href="$namespaceframework_1_1controller_1_1pid.html#a7ecdadf3a1696545d9f999a18fbc76d2" title="Creates a PID controller instance based on the given configuration." alt="" coords="108,86,288,127"/>
+<area shape="rect" id="node4" href="$classframework_1_1controller_1_1pid_1_1PIDConfigBuilder.html#a67c950cf031b2b5f6591b8142bba3c2e" title="Enables derivative low&#45;pass filtering with the given time constant." alt="" coords="109,152,287,208"/>
+<area shape="rect" id="node5" href="$classframework_1_1controller_1_1pid_1_1PIDConfigBuilder.html#a94cac057cae6641675f6f5906bd7a7f4" title="Enables integral clamping (anti&#45;windup) with the given bounds." alt="" coords="113,232,283,288"/>
+<area shape="rect" id="node6" href="$classframework_1_1controller_1_1pid_1_1PIDConfigBuilder.html#a054471f6a3fa89615bd3650f112c065f" title="Enables output clamping with the given bounds." alt="" coords="115,312,281,368"/>
+</map>

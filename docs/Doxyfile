@@ -1,0 +1,48 @@
+#---------------------------------------------------------------------------
+# Project related settings
+#---------------------------------------------------------------------------
+
+PROJECT_NAME           = "POC Robot Framework"
+OUTPUT_DIRECTORY       = /home/diogo/repos/POC/docs
+
+RECURSIVE              = YES
+
+#---------------------------------------------------------------------------
+# Input
+#---------------------------------------------------------------------------
+
+INPUT                  = src
+EXCLUDE_PATTERNS       = */CMakeFiles/*
+
+#---------------------------------------------------------------------------
+# Build
+#---------------------------------------------------------------------------
+
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+OPTIMIZE_OUTPUT_FOR_C  = NO
+EXTRACT_ALL            = YES
+
+#---------------------------------------------------------------------------
+# C++ Settings
+#---------------------------------------------------------------------------
+
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+#---------------------------------------------------------------------------
+# Diagrams
+#---------------------------------------------------------------------------
+
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_GRAPH_MAX_NODES    = 150
+
+
+GENERATE_TREEVIEW      = YES
+
+HTML_EXTRA_STYLESHEET  = docs/theme/doxygen-awesome.css \
+                         docs/theme/doxygen-awesome-sidebar-only.css
+
+HTML_EXTRA_FILES       = docs/theme/doxygen-awesome-darkmode-toggle.js

@@ -1,0 +1,5 @@
+<map id="src/framework/controller/pid/stdparallelpid/include/framework/controller/pid/stdparallelpid/STDParallelPIDController.h" name="src/framework/controller/pid/stdparallelpid/include/framework/controller/pid/stdparallelpid/STDParallelPIDController.h">
+<area shape="rect" id="node1" title=" " alt="" coords="5,5,296,76"/>
+<area shape="rect" id="node2" href="$IPIDController_8h.html" title=" " alt="" coords="71,124,230,165"/>
+<area shape="rect" id="node3" href="$IController_8h.html" title="Defines the base interface and input structure for controllers in the framework." alt="" coords="71,213,230,255"/>
+</map>
